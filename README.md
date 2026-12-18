@@ -1,6 +1,6 @@
 # CD-Deploy-to-EKS-Cluster-from-Jenkins-Pipeline
 
-:book: Overview of the project
+## :book: Overview of the project
 
 ✅ Install kubectl and aws-iam-authenticator on a jenkins server
 ✅ Create kubeconfig file to connect EKS cluster and add it on jenkins server
