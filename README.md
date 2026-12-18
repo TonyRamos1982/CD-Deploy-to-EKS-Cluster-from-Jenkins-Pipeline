@@ -2,8 +2,7 @@
 
 ## :book: Overview of the project
 
-✅ Install kubectl and aws-iam-authenticator on a jenkins server
-
+✅ Install kubectl and aws-iam-authenticator on a jenkins server \
 ✅ Create kubeconfig file to connect EKS cluster and add it on jenkins server
 
 ✅ Add AWS credentials on jenkins for AWS account authentication
