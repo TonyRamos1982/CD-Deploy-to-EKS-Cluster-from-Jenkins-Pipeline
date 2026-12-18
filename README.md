@@ -1,4 +1,4 @@
-# CD-Deploy-to-EKS-Cluster-from-Jenkins-Pipeline
+# 🚀 CD-Deploy-to-EKS-Cluster-from-Jenkins-Pipeline
 
 ## :book: Overview of the project
 
