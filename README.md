@@ -42,4 +42,7 @@ $ --nodes-max 3
 
 ## Install Kubectl and AWS-IAM-Authenticator on a jenkins server
 
+-Now we can start by login into our jenkin server via "docker exec" and installing "kubectl" in our server
+
 <img width="705" height="268" alt="image" src="https://github.com/user-attachments/assets/9b2cc873-e3e8-43e2-b4df-5be78a0534f1" />
+
