@@ -17,7 +17,7 @@
 - Docker
 - AWS EKS
 
-## Overview of the Boutique Microservices Application
+## Deploy a EKS cluster using eksctl from local machine cli 
 
 ```bash
 $ eksctl create cluster \
@@ -31,5 +31,7 @@ $ --nodes-min 1 \
 $ --nodes-max 3
 ```
 
-
 <img width="393" height="131" alt="image" src="https://github.com/user-attachments/assets/f392fe01-c0a5-4e17-8571-de801505098e" />
+
+
+<img width="705" height="268" alt="image" src="https://github.com/user-attachments/assets/9b2cc873-e3e8-43e2-b4df-5be78a0534f1" />
