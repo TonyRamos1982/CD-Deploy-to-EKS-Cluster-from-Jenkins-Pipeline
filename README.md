@@ -40,10 +40,14 @@ $ --nodes-max 3
 - Once we have our EKS cluster up and running with our nodes available we can work on our jenkins server which was created in a Digital Ocean Droplet:
 <img width="1058" height="589" alt="image" src="https://github.com/user-attachments/assets/1cbc928b-94eb-4f7f-a49a-adb04fa29180" />
 
-## Install Kubectl and AWS-IAM-Authenticator on a jenkins server
+## Install Kubectl on a jenkins server
 
 -First we need to SSH into our Digital Ocean droplet VM where we have our jenkins-server running
 -then we can start by login into our jenkin server via "docker exec" and installing "kubectl" in our server using the curl command-line utility
 
 <img width="705" height="268" alt="image" src="https://github.com/user-attachments/assets/9b2cc873-e3e8-43e2-b4df-5be78a0534f1" />
+
+## Install AWS-IAM-Authenticator on a jenkins server
+
+
 
