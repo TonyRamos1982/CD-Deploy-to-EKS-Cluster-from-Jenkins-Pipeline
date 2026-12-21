@@ -33,5 +33,8 @@ $ --nodes-max 3
 
 <img width="393" height="131" alt="image" src="https://github.com/user-attachments/assets/f392fe01-c0a5-4e17-8571-de801505098e" />
 
+- Now that we have created our EKS cluster with a node group we can check the nodes running:
+<img width="705" height="268" alt="image" src="https://github.com/user-attachments/assets/7468d698-452f-4a27-bc6b-05a03c57a238" />
+
 
 <img width="705" height="268" alt="image" src="https://github.com/user-attachments/assets/9b2cc873-e3e8-43e2-b4df-5be78a0534f1" />
