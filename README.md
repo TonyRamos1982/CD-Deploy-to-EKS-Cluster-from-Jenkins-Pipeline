@@ -49,5 +49,8 @@ $ --nodes-max 3
 
 ## Install AWS-IAM-Authenticator on a jenkins server
 
+-Using the curl command line utility download the latest AwS iam authenticator file, change file permission to 755 then install 
+
+<img width="857" height="203" alt="image" src="https://github.com/user-attachments/assets/96c0581f-279c-41df-a649-f33ecaa67730" />
 
 
