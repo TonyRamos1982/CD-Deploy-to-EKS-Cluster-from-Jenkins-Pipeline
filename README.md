@@ -53,4 +53,10 @@ $ --nodes-max 3
 
 <img width="857" height="203" alt="image" src="https://github.com/user-attachments/assets/96c0581f-279c-41df-a649-f33ecaa67730" />
 
+## Create kubeconfig file to connect EKS cluster and add it on jenkins server
+
+- Since we can't create the .kube/config file inside our jenkins server VM because of its running on a lightweight linux image, we need to create the config file in the host vm
+
+<img width="641" height="484" alt="image" src="https://github.com/user-attachments/assets/83787cc6-cf9a-4d5e-bb12-6ca9d424c0ba" />
+
 
