@@ -59,4 +59,17 @@ $ --nodes-max 3
 
 <img width="641" height="484" alt="image" src="https://github.com/user-attachments/assets/83787cc6-cf9a-4d5e-bb12-6ca9d424c0ba" />
 
+- Now we need to copy the kube/config file to the jenkins-server container in the home kube/config directory
+- we need to log into the jenkins server container and in the home directory create the .kube dir
+<img width="417" height="84" alt="image" src="https://github.com/user-attachments/assets/4e8d9554-4f37-4a9d-99f5-341f6bbd392c" />
+
+- now exit and from the host machine copy the config file into the /var/jenkins_home/.kube/ dir  with the following script using docker cp
+```bash
+$ docker cp config f03dff178402:/var/jenkins_home/.kube/
+```
+
+- you can check to make sure the config file is now in the jenkins server containers .kube dir by logging back into the container
+
+## Add AWS credentials on jenkins for AWS account authentication 
+
 
