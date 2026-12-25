@@ -71,5 +71,10 @@ $ docker cp config f03dff178402:/var/jenkins_home/.kube/
 - you can check to make sure the config file is now in the jenkins server containers .kube dir by logging back into the container
 
 ## Add AWS credentials on jenkins for AWS account authentication 
+- Inside your jenkins-server digital-ocean droplet UI in the browser, we have a multibranch-pipeline for our test java-maven-app
+
+Here is the repository link:
+
+https://gitlab.com/twn-devops-bootcamp/latest/11-eks/java-maven-app.git
 
 
