@@ -73,8 +73,21 @@ $ docker cp config f03dff178402:/var/jenkins_home/.kube/
 ## Add AWS credentials on jenkins for AWS account authentication 
 - Inside your jenkins-server digital-ocean droplet UI in the browser, we have a multibranch-pipeline for our test java-maven-app
 
-Here is the repository link:
+-Here is the repository link clone the repo to your own gitlab account if you wish: 
 
 https://gitlab.com/twn-devops-bootcamp/latest/11-eks/java-maven-app.git
+
+-Now we can add the AWS admin credentials using the information from our local machine, the aws key, and id information is inside our .aws/credentials file 
+<img width="609" height="396" alt="image" src="https://github.com/user-attachments/assets/1fb60b13-4cbe-4e96-861d-7378619ec070" />
+
+- Now add credentials type Secret text for AWS key ID and access KEY
+
+<img width="468" height="381" alt="image" src="https://github.com/user-attachments/assets/dcc63e4e-43d5-4c52-b4de-ebdeaa4d2337" />
+
+- Repeat the same process for the aws access key 
+<img width="461" height="351" alt="image" src="https://github.com/user-attachments/assets/5def53bd-af1c-4c59-901a-6e645974b43a" />
+
+
+
 
 
