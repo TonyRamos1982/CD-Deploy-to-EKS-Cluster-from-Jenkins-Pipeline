@@ -98,8 +98,11 @@ https://gitlab.com/twn-devops-bootcamp/latest/11-eks/java-maven-app.git
 <img width="682" height="572" alt="image" src="https://github.com/user-attachments/assets/3f3c89f6-d15a-4c78-8d82-39d876d9c911" />
 
 ## Execute jenkins pipeline
+-now we can run our pipeline and we have successfully deployed our java-maven-app into our AWS-eks-cluster
+<img width="1064" height="508" alt="image" src="https://github.com/user-attachments/assets/c3c136c6-4682-4b61-85dc-4576975973bb" />
 
-
+- we can confirm our pod is running with kubectl get pod from our local machine thats connected to our AWS eks cluster
+<img width="542" height="63" alt="image" src="https://github.com/user-attachments/assets/bffa1271-b533-4555-83c4-580aa0eabbdd" />
 
 
 
