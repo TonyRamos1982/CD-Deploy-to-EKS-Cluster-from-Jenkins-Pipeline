@@ -91,7 +91,9 @@ https://gitlab.com/twn-devops-bootcamp/latest/11-eks/java-maven-app.git
 ## Adjust Jenkinsfile to configure EKS cluster deployment
 
 -Now we can see that our Jenkinsfile inside our java-maven-app folder has the stages for us to deploy the app to our AWS EKS cluster
--we need the environmental variables from our credentials to allow kubectl to be validated with AWS-IAM-authenticator and make the api calls to deploy the sampe NGINX app in our cluster
+-we need the environmental variables from our credentials to allow kubectl to be validated with AWS-IAM-authenticator and make the api calls to deploy the sample NGINX app in our cluster
+
+- Make note of the deploy stage:
 
 <img width="682" height="572" alt="image" src="https://github.com/user-attachments/assets/3f3c89f6-d15a-4c78-8d82-39d876d9c911" />
 
