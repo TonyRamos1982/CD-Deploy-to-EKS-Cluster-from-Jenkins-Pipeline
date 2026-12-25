@@ -77,7 +77,8 @@ $ docker cp config f03dff178402:/var/jenkins_home/.kube/
 
 https://gitlab.com/twn-devops-bootcamp/latest/11-eks/java-maven-app.git
 
--Now we can add the AWS admin credentials using the information from our local machine, the aws key, and id information is inside our .aws/credentials file 
+-Now we can add the AWS admin credentials using the information from our local machine, the aws key, and id information is inside our .aws/credentials file
+
 <img width="609" height="396" alt="image" src="https://github.com/user-attachments/assets/1fb60b13-4cbe-4e96-861d-7378619ec070" />
 
 - Now add credentials type Secret text for AWS key ID and access KEY
