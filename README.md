@@ -81,12 +81,20 @@ https://gitlab.com/twn-devops-bootcamp/latest/11-eks/java-maven-app.git
 
 <img width="609" height="396" alt="image" src="https://github.com/user-attachments/assets/1fb60b13-4cbe-4e96-861d-7378619ec070" />
 
-- Now add credentials type Secret text for AWS key ID and access KEY
+- Now add credentials type Secret text for AWS key ID and access KEY in our Jenkins Server
 
 <img width="468" height="381" alt="image" src="https://github.com/user-attachments/assets/dcc63e4e-43d5-4c52-b4de-ebdeaa4d2337" />
 
 - Repeat the same process for the aws access key 
 <img width="461" height="351" alt="image" src="https://github.com/user-attachments/assets/5def53bd-af1c-4c59-901a-6e645974b43a" />
+
+-Now we can see that our Jenkinsfile inside our java-maven-app folder has the stages for us to deploy the app to our AWS EKS cluster
+-we need the environmental variables from our credentials to allow kubectl to make the api calls and deploy the sampe NGINX app in our cluster
+
+<img width="682" height="572" alt="image" src="https://github.com/user-attachments/assets/3f3c89f6-d15a-4c78-8d82-39d876d9c911" />
+
+
+
 
 
 
