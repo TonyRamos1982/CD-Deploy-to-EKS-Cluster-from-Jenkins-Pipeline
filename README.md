@@ -1,5 +1,8 @@
 # 🚀 Deploy-to-EKS-Cluster-from-Jenkins-Pipeline  
 
+-Here is the repository link clone the repo to your own gitlab account if you wish, the branch for this project is the "deploy-on-k8s":
+
+https://gitlab.com/twn-devops-bootcamp/latest/11-eks/java-maven-app.git
 
 ## :book: Overview of the project
 
@@ -72,10 +75,6 @@ $ docker cp config f03dff178402:/var/jenkins_home/.kube/
 
 ## Add AWS credentials on jenkins for AWS account authentication 
 - Inside your jenkins-server digital-ocean droplet UI in the browser, we have a multibranch-pipeline for our test java-maven-app
-
--Here is the repository link clone the repo to your own gitlab account if you wish, the branch for this project is the "deploy-on-k8s":
-
-https://gitlab.com/twn-devops-bootcamp/latest/11-eks/java-maven-app.git
 
 -Now we can add the AWS admin credentials using the information from our local machine, the aws key, and id information is inside our .aws/credentials file
 
