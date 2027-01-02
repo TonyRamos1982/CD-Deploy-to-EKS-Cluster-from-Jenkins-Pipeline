@@ -1,6 +1,6 @@
 # 🚀 Deploy-to-EKS-Cluster-from-Jenkins-Pipeline  
 
--Here is the repository link clone the repo to your own gitlab account if you wish, the branch for this project is the "deploy-on-k8s":
+-Here is the repository link; clone the repo to your own gitlab account if you wish, the branch for this project is the "deploy-on-k8s":
 
 https://gitlab.com/twn-devops-bootcamp/latest/11-eks/java-maven-app.git
 
